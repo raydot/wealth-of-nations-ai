@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# Chroma vector database
+chroma_db/
+vector_store/
+*.chroma
+
+# Data files (uncomment if you don't want to track the source text)
+# data/wealth_of_nations_guetenberg.txt
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+._*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
